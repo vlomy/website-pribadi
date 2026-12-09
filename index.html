@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home | Nada Portfolio</title>
+
+<style>
+  *{margin:0;
+    padding:0;
+    box-sizing:border-box;
+  }
+  body{
+    background:#080f1e;
+    color:#eaf0fa;
+    font-family:Arial,sans-serif;
+  }
+  header{
+    height:85px;
+    padding:0 8%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    border-bottom:1px solid #24334c;
+  }
+  .logo{font-size:22px;
+    font-weight:bold;
+    letter-spacing:2px;
+  }
+  .logo span,.star{
+    color:#6686b5;
+  }
+  nav{
+    display:flex;
+    gap:25px;
+  }
+  nav a{
+    color:#9baac0;
+    text-decoration:none;
+    font-size:13px;
+    transition:.3s;
+  }
+  nav a:hover,nav a.active{
+    color:#eaf0fa;
+  }
+  .hero{
+    min-height:78vh;
+    padding:65px 10%;
+    display:grid;
+    grid-template-columns:1.2fr .8fr;
+    align-items:center;
+    gap:50px;
+  }
+  .small{
+    color:#7896c0;
+    letter-spacing:4px;
+    font-size:11px;
+  }
+  h1{font-size:clamp(42px,6vw,75px);
+    line-height:1.08;
+    margin:25px 0;
+  }
+  h1 span{
+    color:#7896c0;
+    font-family:Georgia,serif;
+    font-style:italic;
+  }
+  .desc{
+    color:#a6b2c5;
+    line-height:1.9;
+    max-width:450px;
+    font-size:14px;
+  }
+  .btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:14px 25px;
+    background:#eaf0fa;
+    color:#080f1e;
+    text-decoration:none;
+    font-size:12px;
+    letter-spacing:1px;
+    transition:.3s;
+  }
+  .btn:hover{
+    background:#6686b5;
+    color:white;
+    transform:translateY(-3px);
+  }
+  .photo{
+    width:350px;
+    height:350px;
+    position:relative;
+    background:#101d35;
+    padding:8px;
+    border-radius:50%;
+    margin:auto;
+    border:1px solid #6686b5;
+    overflow:hidden;
+    box-shadow:0 0 40px #0008;
+    transition:.4s;
+  }
+  .photo:hover{
+    transform:scale(1.03);
+  }
+  .photo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:50%;
+  }
+  .number{color:#71809a;
+    font-size:11px;
+    letter-spacing:2px;
+    margin-top:35px;
+  }
+  footer{
+    padding:25px 8%;
+    border-top:1px solid #24334c;
+    color:#71809a;
+    text-align:center;
+    font-size:11px;
+  }
+  @media(max-width:700px){
+    header{
+      height:auto;
+      padding:22px 6%;
+      gap:18px;
+      flex-wrap:wrap
+    }
+    nav{
+      gap:13px;
+      flex-wrap:wrap
+    }
+    .hero{
+      grid-template-columns:1fr;
+      padding:55px 8%;
+      text-align:center;
+    }
+    .desc{
+      margin:auto;
+    }
+    .photo{
+      width:270px;height:270px}
+      }
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">ALLOVEETA<span>✦</span></div>
+<nav>
+<a href="home.html" class="active">HOME</a>
+<a href="tentang.html">ABOUT</a>
+<a href="karya.html">WORKS</a>
+<a href="kontak.html">CONTACT</a>
+</nav>
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+<p class="small">✦ Welcome to my personal website</p>
+
+<h1>Hello,<br>I'm <span>Syevita Aisyah.</span></h1>
+
+<p class="desc">
+Mahasiswa Teknologi Informasi yang memiliki ketertarikan
+pada dunia teknologi, kreativitas, desain, dan pengembangan
+sistem. Saya percaya bahwa setiap proses adalah kesempatan
+untuk terus berkembang.
+</p>
+
+<a href="karya.html" class="btn">EXPLORE MY WORKS ↗</a>
+
+<p class="number">01 — PERSONAL WEBSITE / 2026</p>
+</div>
+
+<div class="photo">
+<img src="SYEVITA.jpeg" alt="Foto profil saya">
+</div>
+
+</section>
+
+<footer>© 2026 ALLOVEETA · DESIGNED WITH ✦</footer>
+
+<script>
+console.log("Welcome to my portfolio!");
+</script>
+
+</body>
+</html>

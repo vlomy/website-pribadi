@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | ALLOVEETA</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#080f1e;color:#eaf0fa;font-family:Arial,sans-serif}
+header{padding:25px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #24334c}
+.logo{font-size:22px;font-weight:bold;letter-spacing:2px}
+.logo span{color:#6686b5}
+nav{display:flex;gap:25px}
+nav a{color:#9baac0;text-decoration:none;font-size:13px}
+nav a:hover{color:#eaf0fa}
+.container{max-width:1000px;margin:70px auto;padding:0 30px}
+.content{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+.small{color:#7896c0;letter-spacing:4px;font-size:11px}
+h1{font-size:48px;margin:20px 0}
+p{color:#a6b2c5;font-size:14px;line-height:1.8}
+.info{margin-top:35px}
+.info p{margin:15px 0}
+form{display:flex;flex-direction:column;gap:15px}
+input,textarea{background:#101d35;border:1px solid #344d72;padding:15px;color:#eaf0fa;font-family:Arial;font-size:13px}
+input::placeholder,textarea::placeholder{color:#8394ae}
+textarea{height:140px;resize:vertical}
+input:focus,textarea:focus{outline:1px solid #7896c0}
+button{background:#eaf0fa;color:#080f1e;padding:15px;border:0;cursor:pointer;font-weight:bold;transition:.3s}
+button:hover{background:#6686b5;color:white}
+footer{text-align:center;border-top:1px solid #24334c;padding:25px;color:#71809a;font-size:11px}
+@media(max-width:700px){
+header{flex-wrap:wrap;gap:18px}
+nav{gap:13px}
+.content{grid-template-columns:1fr;gap:40px}
+h1{font-size:40px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">ALLOVEETA<span>✦</span></div>
+<nav>
+<a href="index.html">HOME</a>
+<a href="tentang.html">ABOUT</a>
+<a href="karya.html">WORKS</a>
+<a href="kontak.html">CONTACT</a>
+</nav>
+</header>
+
+<div class="container">
+
+<div class="content">
+
+<div>
+<p class="small">03 / LET'S CONNECT</p>
+<h1>Let's Talk<span style="color:#7896c0">.</span></h1>
+
+<p>
+Terima kasih telah mengunjungi portfolio saya.
+Jika ingin bertanya, berdiskusi, atau bekerja sama,
+silakan hubungi saya melalui informasi berikut.
+</p>
+
+<div class="info">
+<p>✦ Email: vtmakertrsr@gmail.com</p>
+<p>✦ Instagram: @Alloveeta</p>
+<p>✦ Location: Indonesia</p>
+</div>
+</div>
+
+<div>
+<form id="contactForm">
+<input type="text" id="nama" placeholder="Nama kamu" required>
+<input type="email" id="email" placeholder="Email kamu" required>
+<textarea id="pesan" placeholder="Tulis pesan..." required></textarea>
+<button type="submit">SEND MESSAGE ↗</button>
+</form>
+</div>
+
+</div>
+</div>
+
+<footer>© 2026 ALLOVEETA · THANK YOU FOR VISITING ✦</footer>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit",function(e){
+e.preventDefault();
+
+const nama=document.getElementById("nama").value;
+const email=document.getElementById("email").value;
+const pesan=document.getElementById("pesan").value;
+
+const tujuan="nama@email.com";
+
+const isi="Nama: "+nama+
+"\nEmail: "+email+
+"\nPesan: "+pesan;
+
+window.location.href="mailto:"+tujuan+
+"?subject=Pesan Portfolio&body="+encodeURIComponent(isi);
+});
+</script>
+
+</body>
+</html>

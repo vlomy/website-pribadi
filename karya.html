@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Works | ALLOVEETA</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#080f1e;color:#eaf0fa;font-family:Arial,sans-serif}
+header{padding:25px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #24334c}
+.logo{font-size:22px;font-weight:bold;letter-spacing:2px}
+.logo span{color:#6686b5}
+nav{display:flex;gap:25px}
+nav a{color:#9baac0;text-decoration:none;font-size:13px}
+nav a:hover{color:#eaf0fa}
+.container{max-width:1100px;margin:65px auto;padding:0 30px}
+.small{color:#7896c0;letter-spacing:4px;font-size:11px}
+h1{font-size:50px;margin:15px 0}
+.subtitle{color:#a6b2c5;line-height:1.8;margin-bottom:45px}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:35px}
+.card{transition:.3s}
+.card:hover{transform:translateY(-5px)}
+.card:nth-child(even){margin-top:70px}
+.card img{width:100%;height:260px;object-fit:cover;background:#101d35;display:block;border:1px solid #344d72}
+.card h2{font-size:20px;margin:18px 0 8px}
+.card p{color:#9baac0;font-size:13px;line-height:1.7}
+.tag{color:#7896c0;font-size:10px;letter-spacing:2px}
+footer{text-align:center;border-top:1px solid #24334c;padding:25px;color:#71809a;font-size:11px}
+@media(max-width:700px){
+header{flex-wrap:wrap;gap:18px}
+nav{gap:13px}
+.projects{grid-template-columns:1fr}
+.card:nth-child(even){margin-top:0}
+.card img{height:220px}
+h1{font-size:40px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">ALLOVEETA<span>✦</span></div>
+<nav>
+<a href="index.html">HOME</a>
+<a href="tentang.html">ABOUT</a>
+<a href="karya.html">WORKS</a>
+<a href="kontak.html">CONTACT</a>
+</nav>
+</header>
+
+<div class="container">
+
+<p class="small">02 / SELECTED PROJECTS</p>
+<h1>My Works<span style="color:#7896c0">.</span></h1>
+
+<p class="subtitle">
+A collection of projects, experiments, and things
+I have created during my learning journey.
+</p>
+
+<div class="projects">
+
+<div class="card">
+<img src="html.png" alt="Website portfolio">
+<p class="tag">01 — WEB DEVELOPMENT</p>
+<h2>Website Portfolio</h2>
+<p>Membuat website pribadi menggunakan HTML, CSS, dan JavaScript.</p>
+</div>
+
+<div class="card">
+<img src="figma.png" alt="Program Python">
+<p class="tag">02 — UI/UX</p>
+<h2>Figma</h2>
+<p>Membuat Desain Website sederhana untuk mempelajari mengenai UI/UX</p>
+</div>
+
+<div class="card">
+<img src="foto.png" alt="Database SQL">
+<p class="tag">03 — PHOTOGRAPHY</p>
+<h2>Take foto produk</h2>
+<p>Melakukan Take Foto produk agar terlihat lebih menarik dan profesional</p>
+</div>
+
+<div class="card">
+<img src="story.png" alt="Project lainnya">
+<p class="tag">04 — CREATIVE PROJECT</p>
+<h2>Novel</h2>
+<p>Ini adalah Novel pertama saya yang sudah tamat.</p>
+</div>
+
+<div class="card">
+<img src="admin.png" alt="Project lainnya">
+<p class="tag">04 — ADMINISTRASI</p>
+<h2>Admin Sosial Media</h2>
+<p>Mengelola serta menganalisis kemajuan akun dalam waktu minimal satu bulan</p>
+</div>
+
+</div>
+</div>
+
+<footer>© 2026 ALLOVEETA · ✦</footer>
+
+<script>
+document.querySelectorAll(".card").forEach(card=>{
+card.addEventListener("mouseenter",()=>{
+card.style.transform="translateY(-5px)";
+});
+card.addEventListener("mouseleave",()=>{
+card.style.transform="translateY(0)";
+});
+});
+</script>
+
+</body>
+</html>
